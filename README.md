@@ -6,7 +6,7 @@
 <p>Consiste em reproduzir de forma computacional as Equações Diferenciais Ordinárias proposta pelos autores, as quais descrevem a dinâmica da resposta do sistema imunológico à vacinação contra a febre amarela.
 
 <h3>Objetivo</h3>
-<p> O objetivo além de reproduzir, é compreender o modelo determinístico, a implementação das equações foi utilizando a linguagem de programação C++.<p>
+<p> O objetivo além de reproduzir, é compreender o modelo determinístico, e analisar os resultados obtidos.<p>
 
 <p>Essa implementação irá servir como base para minha pesquisa sobre a vacina Qdenga. A intenção é utilizar esse modelo como ponto de partida sobre a resposta imunológica associada à vacinação contra a dengue.</p>
 
