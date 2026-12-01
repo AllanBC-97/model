@@ -34,7 +34,7 @@ struct Estado
 };
     
 
-Estado derivadas(const Estado& y, const Parametros& p) {
+Estado derivadas(const Estado &y, const Parametros &p) {
 Estado e;
     e.V  = p.pi_v * y.V - p.k_a * y.V * y.A; //equacao 4
     e.BN = p.alfa_n * (p.BN0 - y.BN) - p.beta_n * y.V * y.BN; //equacao 5
@@ -53,7 +53,7 @@ Estado e;
     x ->um escalar
 */
 
-Estado somar(Estado& a, Estado& b, double x) {
+Estado somar(Estado &a, Estado &b, double x) {
     Estado r;
     r.V  = a.V  + x * b.V;
     r.BN = a.BN + x * b.BN;
@@ -67,7 +67,7 @@ Estado somar(Estado& a, Estado& b, double x) {
 //RUNGE-KUTTA DE 4ª ordem
 
 
-Estado rk4(Estado& y, double h, const Parametros& p) {
+Estado rk4(Estado &y, double h, const Parametros &p) {
     Estado k1 = derivadas(y, p);
     Estado k2 = derivadas(somar(y, k1, h / 2.0), p);
     Estado k3 = derivadas(somar(y, k2, h / 2.0), p);
